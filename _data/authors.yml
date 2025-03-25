@@ -6,6 +6,10 @@
 #   url: {homepage_of_author}
 # -------------------------------------
 
+mcyc:
+  name: Mike Chen
+  url: https://github.com/mcyc/
+
 cotes:
   name: Cotes Chung
   twitter: cotes2020
