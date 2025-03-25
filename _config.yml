@@ -196,6 +196,8 @@ defaults:
 
 sass:
   style: compressed
+  load_paths:
+    - vendors
 
 compress_html:
   clippings: all
